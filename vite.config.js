@@ -7,6 +7,6 @@ export default defineConfig({
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
-  base: "/khushiyon-ke-char-saal/",
+  base: "/neeraj-love-priya/",
   plugins: [react()],
 })
