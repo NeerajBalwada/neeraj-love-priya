@@ -6,18 +6,19 @@ export default function Finale() {
         </h1>
   
         <p>
-          If I had to choose again,
+          अगर मुझे फिर से चुनना पड़े, 
         </p>
   
         <p>
-          I would still choose you.
+        तो मैं फिर भी तुम्हें ही चुनूँगा। 
         </p>
   
         <p>
-          Every single time.
+        हर एक बार।
         </p>
   
-        <h2>❤️ Priya ❤️</h2>
+        <h2>❤️ Happy Marraige Anniversary Love of My Life ❤️</h2>
+        <h2> Priya ❤️ Neeraj </h2>
       </section>
     );
   }

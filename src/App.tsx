@@ -8,19 +8,23 @@ import Finale from "./components/Finale";
 import ScratchMemory from "./components/ScratchMemory";
 import FallingHearts from "./components/FallingHearts";
 import BackgroundMusic from "./components/BackgroundMusic";
+import PrizeWheel from "./components/PrizeWheel";
+import FlowersOnTap from "./components/FlowersOnTap";
 
 export default function App() {
   return (
     <>
- /*    <BackgroundMusic />
-      <FallingHearts/>
+       <BackgroundMusic />
+      <FallingHearts />
       <Hero />
       <ScratchMemory />
       <Counter />
       <Timeline />
       <Gallery />
       <Letter />
-      <Reasons />*/
+      <Reasons /> 
+      <PrizeWheel />
+      <FlowersOnTap />
       <Finale />
     </>
   );

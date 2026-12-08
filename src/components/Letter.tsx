@@ -19,15 +19,15 @@ export default function Letter() {
 
       {open && (
         <div className="card">
-          <p>Dear Priya,</p>
+          <p>Dear Priya - Mera pyar Mera subkuch,</p>
 
           <br />
 
           <p>
-            Thank you for every smile,
-            every laugh, every memory
-            and every moment we've
-            shared.
+          25 March दिसंबर 2022 (Yaad hai muze aaj bhi wo din) से शुरू हुई यह कहानी,
+        आज भी हर दिन और खूबसूरत हो रही है।
+        तुम साथ हो तो हर सफर आसान लगता है,
+        और हर सपना अपना सा लगता है। 
           </p>
 
           <br />
